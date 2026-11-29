@@ -7,8 +7,6 @@
 - 🚀 Interested in Software Development.
 - 💡 I love learning new technologies and building projects.
 
-### 🛠️ Languages & Technologies
-
 ### 🛠️ Skills & Technologies
 
 <p align="left">
