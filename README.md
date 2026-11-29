@@ -9,13 +9,11 @@
 
 ### 🛠️ Languages & Technologies
 
-- Java
-- Python
-- HTML
-- CSS
-- JavaScript
-- MySQL
-- Git & GitHub
+### 🛠️ Skills & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github" />
+</p>
 
 ### 📫 Connect With Me
 
