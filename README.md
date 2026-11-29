@@ -13,15 +13,9 @@
   <img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github" />
 </p>
 
-🎯 My Goals
+### 🎯 My Goals
 
-📚 Improve my programming skills.
-
-💻 Build creative and useful projects.
-
-🌱 Learn new technologies.
-
-🚀 Grow as a Software Developer.
+📚 Improve programming skills • 💻 Build projects • 🌱 Learn new technologies • 🚀 Become a Software Developer
 
 💭 Daily Reminder
 
