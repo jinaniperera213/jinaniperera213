@@ -13,6 +13,22 @@
   <img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github" />
 </p>
 
+🎯 My Goals
+
+📚 Improve my programming skills.
+
+💻 Build creative and useful projects.
+
+🌱 Learn new technologies.
+
+🚀 Grow as a Software Developer.
+
+💭 Daily Reminder
+
+<p align="center">
+  <i>"Every expert was once a beginner. Keep learning and never give up!"</i>
+</p>
+
 ### 📫 Connect With Me
 
 <p align="center">
@@ -24,4 +40,11 @@
 <p align="center">
   Feel free to connect with me and explore my projects!
 </p>
-✨ Thanks for visiting my profile!
+
+---
+
+<p align="center">
+  ✨ <b>Thanks for visiting my profile!</b> ✨
+  <br>
+  💜 Keep Learning | Keep Growing | Keep Coding 💻
+</p>
